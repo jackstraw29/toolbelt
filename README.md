@@ -6,7 +6,7 @@
 
 Skills and agents for Claude that I built for my own work and kept because they held up.
 
-I am a second-generation carpenter and the owner of [Mydland Collective](https://github.com/jackstraw29) and its companies. I run jobs and businesses, not a design studio or a software shop. Everything here started as a real problem on my desk, got used until the rough edges came off, and is written so another owner can pick it up without a manual.
+I am a serial entrepreneur and the owner of [Mydland Collective](https://github.com/jackstraw29) and its companies. I run jobs and businesses, not a design studio or a software shop. Everything here started as a real problem on my desk, got used until the rough edges came off, and is written so another owner can pick it up without a manual.
 
 This is where friends and colleagues try my skills and tell me what broke, before those skills go into the AI operating system we are building for construction.
 
