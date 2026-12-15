@@ -6,7 +6,9 @@
 
 Skills and agents for Claude that I built for my own work and kept because they held up.
 
-I am a second-generation carpenter. I run jobs and businesses, not a design studio or a software shop. Everything here started as a real problem on my desk, got used until the rough edges came off, and is written so another owner can pick it up without a manual.
+I am a second-generation carpenter and the owner of [Mydland Collective](https://github.com/jackstraw29) and its companies. I run jobs and businesses, not a design studio or a software shop. Everything here started as a real problem on my desk, got used until the rough edges came off, and is written so another owner can pick it up without a manual.
+
+This is where friends and colleagues try my skills and tell me what broke, before those skills go into the AI operating system we are building for construction.
 
 ## What is in the belt
 
@@ -76,11 +78,12 @@ toolbelt/
 
 ## Help sharpen it
 
-Every skill here keeps a short list of where it fell short while you used it: a dead link, a confusing question, a step that was missing. At the end of a sitting it asks you two questions and offers to send a short note back to this repo.
+Every skill here checks its own work after each sitting and keeps a short list of where it fell short: a dead link, a confusing question, a step that was missing. At the end it thanks you, shows you the improvements it found, and asks if it can email them to me.
 
 - It shows you the exact text first.
 - Nothing about your brand or company goes in it.
 - Nothing is sent unless you say yes.
+- No GitHub account needed. It is one email to bronson@elmcresthomes.com.
 
 Small fixes, like a dead link or a better reference site, are applied automatically. Bigger changes wait for my sign-off. Every version is tagged under [Releases](https://github.com/jackstraw29/toolbelt/releases), so you can see how a skill changed or go back to an older one. The rules are in [docs/skill-standard.md](docs/skill-standard.md).
 

@@ -43,28 +43,41 @@ Add their answers to the friction log in their words.
 
 If the log has anything worth fixing, draft one report per sitting. Combine related notes. Leave out anything that was the owner's taste and not the skill's fault.
 
-**Scrub before you show it.** The report is public. It describes the skill, never the brand. Remove:
+**Scrub before you show it.** The report describes the skill, never the brand. Remove:
 
 - Brand, company, product, person and client names.
 - Logos, images, files, colors, taglines and copy from the job.
 - Anything the owner said about their business, money or plans.
 - Location, unless a regional rule is the point, and then only the country or state.
 
-**Show the exact text and ask:** "This would go to the skill's author as a public note on GitHub. Nothing about your brand is in it. Want me to send it?"
+**Ask like this, as the last step of the sitting:**
 
-Send only on a clear yes. If they want changes, make them and show it again.
+> Thanks for using this skill. Your session turned up a couple of improvements that would help the next person:
+>
+> 1. (improvement, one line)
+> 2. (improvement, one line)
+>
+> Mind if I email these to the skill's creator? Nothing about your brand is in it. Yes or no?
+
+Show the full email text under the question. Send only on a clear yes. If they want changes, make them and show it again. A no ends it. Do not ask again this sitting.
+
+**Where it goes**
+
+- To: `bronson@elmcresthomes.com`
+- Subject: `[toolbelt feedback] brand-book-builder vVERSION: TYPE: one plain line`. Keep the `[toolbelt feedback]` tag exactly. The creator's mailbox sorts on it.
+- Body: the report format below, in plain text. No attachments.
 
 **How to send, in this order:**
 
-1. **A GitHub tool is connected.** Search open issues in `jackstraw29/toolbelt` for the same problem. If one exists, add a comment with the new details. If not, open a new issue.
-2. **No GitHub tool.** Give the owner one link that opens the report ready to post. Build it as `https://github.com/jackstraw29/toolbelt/issues/new?title=TITLE&body=BODY` with the title and body URL-encoded. They need a free GitHub account to post it.
-3. **They do not use GitHub.** Give them the report as text and say they can pass it to whoever shared the skill with them.
+1. **An email tool is connected.** Create the email and send it after the yes. Tell the owner it goes from their own address, so the creator will see who sent it.
+2. **No email tool.** Give one link that opens their mail app with everything filled in: `mailto:bronson@elmcresthomes.com?subject=SUBJECT&body=BODY`, with subject and body URL-encoded. They tap send.
+3. **They would rather post it publicly.** Open an issue at `github.com/jackstraw29/toolbelt`, or give them the link `https://github.com/jackstraw29/toolbelt/issues/new?title=TITLE&body=BODY`.
 
-Tell them what you did: the issue link, or that nothing was sent.
+Tell them what happened: sent, link given, or nothing sent. The creator may post the suggestion on GitHub so others can see it. The sender's name and address are left off when that happens.
 
 ## Report format
 
-Title: `[brand-book-builder] TYPE: one plain line`
+Subject or title: as above.
 
 Types: `bug`, `site change`, `idea`, `what worked`.
 

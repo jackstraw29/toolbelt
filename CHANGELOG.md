@@ -2,6 +2,10 @@
 
 ## brand-book-builder
 
+### 1.3.0
+- Feedback now goes by email, so no GitHub account is needed. The skill thanks the user, lists the improvements it found and asks for a yes before sending.
+- Posting a public issue is still available as an option.
+
 ### 1.2.0
 - Added the self-check: a four-way review of each sitting that always produces improvements, marked small or big.
 - Added local additions: small improvements are kept and reused on the user's own machine, and promoted into the skill once they prove out.
