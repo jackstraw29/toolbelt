@@ -1,0 +1,17 @@
+{
+  "name": "toolbelt",
+  "owner": { "name": "jackstraw29" },
+  "metadata": {
+    "description": "Skills and agents for Claude, built on real jobs.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "brand-book-builder",
+      "description": "Build a brand as a guided interview: pick from real examples, get a brand book.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/brand-book-builder"]
+    }
+  ]
+}
