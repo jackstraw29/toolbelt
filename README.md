@@ -74,6 +74,16 @@ toolbelt/
 └── .claude-plugin/              marketplace file for Claude Code
 ```
 
+## Help sharpen it
+
+Every skill here keeps a short list of where it fell short while you used it: a dead link, a confusing question, a step that was missing. At the end of a sitting it asks you two questions and offers to send a short note back to this repo.
+
+- It shows you the exact text first.
+- Nothing about your brand or company goes in it.
+- Nothing is sent unless you say yes.
+
+You can also [open an issue](https://github.com/jackstraw29/toolbelt/issues/new/choose) yourself. Fixes ship in the next version so everyone gets them. See [CHANGELOG.md](CHANGELOG.md) and [docs/maintaining.md](docs/maintaining.md).
+
 ## Credit
 
 The show-then-pick method in Brand Book Builder is adapted from Jack Roberts' video *How to Use Claude Design Better Than 99% of People*. The copy checks lean on [Slop Monster](https://github.com/ItsssssJack/SlopMonster) and Steve Krug's *Don't Make Me Think*.

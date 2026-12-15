@@ -1,0 +1,50 @@
+name: Skill feedback
+description: A bug, a site that changed, an idea, or something that worked well.
+title: "[brand-book-builder] "
+labels: ["skill-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Keep your brand and company details out of it. This page is public.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Bug
+        - Site change
+        - Idea
+        - What worked
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version
+      description: Ask Claude "what version of the brand book builder is this?"
+  - type: input
+    id: stage
+    attributes:
+      label: Stage
+      placeholder: "2. Logo"
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: textarea
+    id: change
+    attributes:
+      label: Suggested change
+      description: Exact wording for the skill, if you have it.
+  - type: input
+    id: setup
+    attributes:
+      label: Setup
+      placeholder: "Claude app, browser tool yes, image generator no"

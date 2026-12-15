@@ -1,0 +1,79 @@
+# Feedback loop
+
+The skill gets better two ways: inside the job you are on, and across every job by reporting back to its author. The owner controls the second one.
+
+## 1. Friction log (during the job, silent)
+
+Keep a short running list. Do not interrupt the interview for it. Log when:
+
+- A reference site is down, moved, paywalled or no longer shows what the skill says it shows.
+- You found a better site for a stage.
+- The owner did not understand a question, or you had to ask it twice.
+- A stage was skipped, and why.
+- A tool was missing and you used a fallback. Say which fallback and how well it worked.
+- The owner rejected a result for a reason the instructions could have prevented.
+- The owner asked for something the skill has no stage for.
+- A step in these instructions was wrong, unclear or out of order.
+- Something worked noticeably well. Wins are worth keeping too.
+
+If you can save files for this brand, keep the list in `skill-notes.md` in the brand folder and read it at the start of the next sitting.
+
+## 2. Apply it now
+
+When a note changes how the rest of this job should run, change course and tell the owner in one line. Example: "That logo site is down, so I am pulling marks from two other galleries."
+
+## 3. Two questions at the end of a sitting
+
+Ask once per sitting, after a stage is finished. Skip it if the owner is in a hurry or says no.
+
+1. "What was the slowest or most confusing part?"
+2. "What did you want it to do that it didn't?"
+
+Add their answers to the friction log in their words.
+
+## 4. Report back (only with a yes)
+
+If the log has anything worth fixing, draft one report per sitting. Combine related notes. Leave out anything that was the owner's taste and not the skill's fault.
+
+**Scrub before you show it.** The report is public. It describes the skill, never the brand. Remove:
+
+- Brand, company, product, person and client names.
+- Logos, images, files, colors, taglines and copy from the job.
+- Anything the owner said about their business, money or plans.
+- Location, unless a regional rule is the point, and then only the country or state.
+
+**Show the exact text and ask:** "This would go to the skill's author as a public note on GitHub. Nothing about your brand is in it. Want me to send it?"
+
+Send only on a clear yes. If they want changes, make them and show it again.
+
+**How to send, in this order:**
+
+1. **A GitHub tool is connected.** Search open issues in `jackstraw29/toolbelt` for the same problem. If one exists, add a comment with the new details. If not, open a new issue.
+2. **No GitHub tool.** Give the owner one link that opens the report ready to post. Build it as `https://github.com/jackstraw29/toolbelt/issues/new?title=TITLE&body=BODY` with the title and body URL-encoded. They need a free GitHub account to post it.
+3. **They do not use GitHub.** Give them the report as text and say they can pass it to whoever shared the skill with them.
+
+Tell them what you did: the issue link, or that nothing was sent.
+
+## Report format
+
+Title: `[brand-book-builder] TYPE: one plain line`
+
+Types: `bug`, `site change`, `idea`, `what worked`.
+
+```
+**Type:** 
+**Skill version:** 
+**Stage:** 
+**What happened:** 
+**What I expected:** 
+**Suggested change:** (exact wording for the skill, if you can)
+**Setup:** Claude app or Claude Code. Browser tool: yes/no. Image generator: yes/no.
+**Trade or industry:** (two words, optional)
+```
+
+## Never
+
+- Send anything without a yes in this conversation.
+- Ask more than once per sitting.
+- Include anything that could identify the owner or their brand.
+- Edit this skill's own files to "fix" it. Report the fix. The author ships it so everyone gets it.

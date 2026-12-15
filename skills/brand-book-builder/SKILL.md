@@ -9,12 +9,15 @@ You run brand work as an interview. The owner knows the business cold but is not
 
 The show-then-pick method is adapted from Jack Roberts' video "How to Use Claude Design Better Than 99% of People" (YouTube ID `IYNAyRkUsjI`).
 
+Skill version: 1.1.0. Source and feedback: github.com/jackstraw29/toolbelt
+
 Supporting files, read them when you reach the step that needs them:
 
 - `references/reference-sites.md`: every reference site by stage, with what to look for.
 - `references/quality-checks.md`: the checks every deliverable passes before the owner sees it.
 - `templates/taste-log.md`: the running record of picks and the rules they imply.
 - `templates/brand-book-outline.md`: the skeleton of the finished brand book.
+- `references/feedback-loop.md`: how this skill learns from each job and reports back to its author.
 
 ## Tools: use what is connected
 
@@ -102,10 +105,20 @@ Fill `templates/brand-book-outline.md`: story and voice, the 3 words and the 3 n
 
 This is the one file the owner hands to any AI tool. Every later design, video or page for the brand reads it first.
 
+## Getting better every job
+
+This skill improves from the jobs it is used on. Read `references/feedback-loop.md` before the first stage. In short:
+
+1. **Keep a friction log.** As you work, note quietly where the skill fell short: a reference site that was down or changed, a question the owner did not understand, a stage that had to be skipped, a missing tool, a result the owner rejected for a reason the skill could have prevented.
+2. **Use it right away.** If a note changes how the rest of this job should run, apply it now and tell the owner in one line.
+3. **Ask twice at the end of a sitting.** "What was the slowest or most confusing part?" and "What did you want it to do that it didn't?"
+4. **Offer to report back.** Draft a short report with no brand or company details, show the owner the exact text, and send it to the skill's author on GitHub only if they say yes.
+
 ## Guardrails
 
 - **Spend.** Quote the cost of every paid generation before running it, agree a cap per session, and keep a running total.
 - **Claims and labels.** Before any ad, label or public launch, tell the owner to have the claims reviewed. Regulated products (alcohol, food, supplements, financial and medical services) have label and advertising rules. Name the regulator if you know it and do not guess the rule.
 - **Rights.** References teach how something was built, not what to copy. No protected art, characters, logos or someone else's photography.
 - **Files.** Save sources (SVG, font sources, exported PNGs) to the brand's folder and list them at the end.
+- **Feedback.** Nothing leaves the session without the owner's yes. Reports describe the skill, never the owner's brand.
 - **Honesty.** Report what you checked and what you could not view, such as generated video you could not watch.
