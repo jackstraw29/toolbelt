@@ -51,7 +51,7 @@ Plan on a few sittings. The brief takes about twenty minutes. Each stage after t
 
 ## What you need
 
-These skills are designed to run in Claude, ChatGPT or Codex. I build and test on Claude first.
+Right now I build mostly on GPT-6.3 Astra and Claude Fable 5.2. These skills use the open Agent Skills format, so you can run them in ChatGPT, Codex or Claude either way.
 
 Some skills and agents name a model for a step, and orchestrators hand small tasks to smaller models. If your plan does not include a model a skill asks for, it uses the best one you have and tells you what it could not do. A higher paid plan, such as Claude Pro, Max or Ultra, gets you the full result.
 
