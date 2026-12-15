@@ -17,7 +17,15 @@ Skills need to be turned on for your plan. If you do not see Skills in Settings,
 /plugin install brand-book-builder@toolbelt
 ```
 
-## By hand
+## Codex
+
+Copy the folder `skills/brand-book-builder` into `~/.agents/skills/`, then restart Codex.
+
+## ChatGPT
+
+The ChatGPT desktop app reads the same skill format. Add the `skills/brand-book-builder` folder as a skill there. I have not tested this one on ChatGPT yet, so tell me how it goes.
+
+## By hand (Claude Code)
 
 Copy the folder `skills/brand-book-builder` into `~/.claude/skills/` (every project) or `.claude/skills/` (one project).
 

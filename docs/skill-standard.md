@@ -9,7 +9,8 @@ Every skill and agent in this repo is built the same way, so it can check itself
 3. **A friction log and local additions.** Small improvements are used right away on that machine and kept in a notes file.
 4. **A feedback loop** (`references/feedback-loop.md`). With the user's yes, and with their private details stripped, it reports back here as an issue.
 5. **Guardrails** covering money, rights, privacy and honesty about what was not checked.
-6. **A packaged file** in `dist/` and a tagged release for every version.
+6. **Model notes.** Written to run in Claude, ChatGPT or Codex. If a step needs a top model, the skill says so. If that model is not available, it uses the best one there is and tells the user what it could not do. Orchestrators hand small tasks to smaller models.
+7. **A packaged file** in `dist/` and a tagged release for every version.
 
 ## Small and big changes
 

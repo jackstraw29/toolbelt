@@ -49,6 +49,12 @@ Most owners cannot describe the brand they want, but they know it the second the
 
 Plan on a few sittings. The brief takes about twenty minutes. Each stage after that is one round of looking and picking.
 
+## What you need
+
+These skills are designed to run in Claude, ChatGPT or Codex. I build and test on Claude first.
+
+Some skills and agents name a model for a step, and orchestrators hand small tasks to smaller models. If your plan does not include a model a skill asks for, it uses the best one you have and tells you what it could not do. A higher paid plan, such as Claude Pro, Max or Ultra, gets you the full result.
+
 ## Install
 
 **Claude app:** download [`dist/brand-book-builder.skill`](dist/brand-book-builder.skill), upload it under Skills in Settings, then say *"Build a brand book for my company."*
