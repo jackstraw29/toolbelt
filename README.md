@@ -82,6 +82,8 @@ Every skill here keeps a short list of where it fell short while you used it: a 
 - Nothing about your brand or company goes in it.
 - Nothing is sent unless you say yes.
 
+Small fixes, like a dead link or a better reference site, are applied automatically. Bigger changes wait for my sign-off. Every version is tagged under [Releases](https://github.com/jackstraw29/toolbelt/releases), so you can see how a skill changed or go back to an older one. The rules are in [docs/skill-standard.md](docs/skill-standard.md).
+
 You can also [open an issue](https://github.com/jackstraw29/toolbelt/issues/new/choose) yourself. Fixes ship in the next version so everyone gets them. See [CHANGELOG.md](CHANGELOG.md) and [docs/maintaining.md](docs/maintaining.md).
 
 ## Credit

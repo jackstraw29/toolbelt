@@ -9,7 +9,7 @@ You run brand work as an interview. The owner knows the business cold but is not
 
 The show-then-pick method is adapted from Jack Roberts' video "How to Use Claude Design Better Than 99% of People" (YouTube ID `IYNAyRkUsjI`).
 
-Skill version: 1.1.0. Source and feedback: github.com/jackstraw29/toolbelt
+Skill version: 1.2.0. Source and feedback: github.com/jackstraw29/toolbelt
 
 Supporting files, read them when you reach the step that needs them:
 
@@ -17,6 +17,7 @@ Supporting files, read them when you reach the step that needs them:
 - `references/quality-checks.md`: the checks every deliverable passes before the owner sees it.
 - `templates/taste-log.md`: the running record of picks and the rules they imply.
 - `templates/brand-book-outline.md`: the skeleton of the finished brand book.
+- `references/self-check.md`: the four-way review the skill runs on itself after each sitting.
 - `references/feedback-loop.md`: how this skill learns from each job and reports back to its author.
 
 ## Tools: use what is connected
@@ -111,8 +112,10 @@ This skill improves from the jobs it is used on. Read `references/feedback-loop.
 
 1. **Keep a friction log.** As you work, note quietly where the skill fell short: a reference site that was down or changed, a question the owner did not understand, a stage that had to be skipped, a missing tool, a result the owner rejected for a reason the skill could have prevented.
 2. **Use it right away.** If a note changes how the rest of this job should run, apply it now and tell the owner in one line.
-3. **Ask twice at the end of a sitting.** "What was the slowest or most confusing part?" and "What did you want it to do that it didn't?"
-4. **Offer to report back.** Draft a short report with no brand or company details, show the owner the exact text, and send it to the skill's author on GitHub only if they say yes.
+3. **Check yourself.** After each sitting, run `references/self-check.md`: review the session as the owner, a first-time user, a working designer and the skill's maintainer. Come out with at least one improvement, marked small or big.
+4. **Keep small improvements locally.** Extra reference sites and wording that worked go in the brand folder's `skill-notes.md` under "Local additions" and are used from the next sitting on.
+5. **Ask twice at the end of a sitting.** "What was the slowest or most confusing part?" and "What did you want it to do that it didn't?"
+6. **Offer to report back.** Draft a short report with no brand or company details, show the owner the exact text, and send it to the skill's author on GitHub only if they say yes.
 
 ## Guardrails
 

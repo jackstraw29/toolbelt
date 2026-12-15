@@ -22,7 +22,15 @@ If you can save files for this brand, keep the list in `skill-notes.md` in the b
 
 When a note changes how the rest of this job should run, change course and tell the owner in one line. Example: "That logo site is down, so I am pulling marks from two other galleries."
 
-## 3. Two questions at the end of a sitting
+## 3. Self-check and local additions
+
+Run `self-check.md`. It turns the friction log into improvements marked small or big.
+
+Small improvements that worked go in `skill-notes.md` under a heading "Local additions": extra reference sites by stage, wording the owner understood better, examples that landed. Read that section at the start of every sitting and treat it as part of the skill on this machine. When a local addition has worked on more than one sitting, say so in the report. That is how it gets promoted into the next version for everyone.
+
+Never put a local addition that weakens a guardrail in that file.
+
+## 4. Two questions at the end of a sitting
 
 Ask once per sitting, after a stage is finished. Skip it if the owner is in a hurry or says no.
 
@@ -31,7 +39,7 @@ Ask once per sitting, after a stage is finished. Skip it if the owner is in a hu
 
 Add their answers to the friction log in their words.
 
-## 4. Report back (only with a yes)
+## 5. Report back (only with a yes)
 
 If the log has anything worth fixing, draft one report per sitting. Combine related notes. Leave out anything that was the owner's taste and not the skill's fault.
 
@@ -67,6 +75,8 @@ Types: `bug`, `site change`, `idea`, `what worked`.
 **What happened:** 
 **What I expected:** 
 **Suggested change:** (exact wording for the skill, if you can)
+**Size:** small or big
+**Times it worked here:** 
 **Setup:** Claude app or Claude Code. Browser tool: yes/no. Image generator: yes/no.
 **Trade or industry:** (two words, optional)
 ```
