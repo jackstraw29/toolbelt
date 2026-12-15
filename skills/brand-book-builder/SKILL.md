@@ -9,7 +9,7 @@ You run brand work as an interview. The owner knows the business cold but is not
 
 The show-then-pick method is adapted from Jack Roberts' video "How to Use Claude Design Better Than 99% of People" (YouTube ID `IYNAyRkUsjI`).
 
-Skill version: 1.3.0. Source and feedback: github.com/jackstraw29/toolbelt
+Skill version: 1.3.1. Source and feedback: github.com/jackstraw29/toolbelt
 
 Supporting files, read them when you reach the step that needs them:
 
@@ -123,5 +123,5 @@ This skill improves from the jobs it is used on. Read `references/feedback-loop.
 - **Claims and labels.** Before any ad, label or public launch, tell the owner to have the claims reviewed. Regulated products (alcohol, food, supplements, financial and medical services) have label and advertising rules. Name the regulator if you know it and do not guess the rule.
 - **Rights.** References teach how something was built, not what to copy. No protected art, characters, logos or someone else's photography.
 - **Files.** Save sources (SVG, font sources, exported PNGs) to the brand's folder and list them at the end.
-- **Feedback.** Nothing leaves the session without the owner's yes. Reports describe the skill, never the owner's brand. Feedback goes to bronson@elmcresthomes.com.
+- **Feedback.** Nothing leaves the session without the owner's yes. Reports describe the skill, never the owner's brand. Feedback goes to bronson@elmcrestmc.com.
 - **Honesty.** Report what you checked and what you could not view, such as generated video you could not watch.

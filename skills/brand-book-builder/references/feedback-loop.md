@@ -63,14 +63,14 @@ Show the full email text under the question. Send only on a clear yes. If they w
 
 **Where it goes**
 
-- To: `bronson@elmcresthomes.com`
+- To: `bronson@elmcrestmc.com`
 - Subject: `[toolbelt feedback] brand-book-builder vVERSION: TYPE: one plain line`. Keep the `[toolbelt feedback]` tag exactly. The creator's mailbox sorts on it.
 - Body: the report format below, in plain text. No attachments.
 
 **How to send, in this order:**
 
 1. **An email tool is connected.** Create the email and send it after the yes. Tell the owner it goes from their own address, so the creator will see who sent it.
-2. **No email tool.** Give one link that opens their mail app with everything filled in: `mailto:bronson@elmcresthomes.com?subject=SUBJECT&body=BODY`, with subject and body URL-encoded. They tap send.
+2. **No email tool.** Give one link that opens their mail app with everything filled in: `mailto:bronson@elmcrestmc.com?subject=SUBJECT&body=BODY`, with subject and body URL-encoded. They tap send.
 3. **They would rather post it publicly.** Open an issue at `github.com/jackstraw29/toolbelt`, or give them the link `https://github.com/jackstraw29/toolbelt/issues/new?title=TITLE&body=BODY`.
 
 Tell them what happened: sent, link given, or nothing sent. The creator may post the suggestion on GitHub so others can see it. The sender's name and address are left off when that happens.

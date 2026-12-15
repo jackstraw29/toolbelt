@@ -6,7 +6,7 @@ How feedback turns into a better skill. The rules for what counts as small or bi
 
 Each skill runs a self-check after every sitting and, with the user's yes, files a short report here as an issue titled like `[brand-book-builder] site change: ...`. People can also file one by hand.
 
-Most feedback arrives by email. Each skill asks its user for a yes, then sends one email to bronson@elmcresthomes.com with `[toolbelt feedback]` in the subject. A mail rule files those in a folder named Toolbelt Feedback. Each one is then opened as an issue here with the sender's name and email address left off, so the weekly pass can treat it like any other report.
+Most feedback arrives by email. Each skill asks its user for a yes, then sends one email to bronson@elmcrestmc.com with `[toolbelt feedback]` in the subject. A mail rule files those in a folder named Toolbelt Feedback. Each one is then opened as an issue here with the sender's name and email address left off, so the weekly pass can treat it like any other report.
 
 ## The weekly pass
 

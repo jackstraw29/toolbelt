@@ -83,7 +83,7 @@ Every skill here checks its own work after each sitting and keeps a short list o
 - It shows you the exact text first.
 - Nothing about your brand or company goes in it.
 - Nothing is sent unless you say yes.
-- No GitHub account needed. It is one email to bronson@elmcresthomes.com.
+- No GitHub account needed. It is one email to bronson@elmcrestmc.com.
 
 Small fixes, like a dead link or a better reference site, are applied automatically. Bigger changes wait for my sign-off. Every version is tagged under [Releases](https://github.com/jackstraw29/toolbelt/releases), so you can see how a skill changed or go back to an older one. The rules are in [docs/skill-standard.md](docs/skill-standard.md).
 

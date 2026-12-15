@@ -2,6 +2,9 @@
 
 ## brand-book-builder
 
+### 1.3.1
+- Feedback now goes to bronson@elmcrestmc.com.
+
 ### 1.3.0
 - Feedback now goes by email, so no GitHub account is needed. The skill thanks the user, lists the improvements it found and asks for a yes before sending.
 - Posting a public issue is still available as an option.
